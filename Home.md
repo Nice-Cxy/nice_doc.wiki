@@ -7,7 +7,7 @@
 
 ####工具分享
 
-* [头脑风暴的工具](https://github.com/Nice-Cxy/nice_doc/wiki/Android)
+* [头脑风暴的工具](https://github.com/Nice-Cxy/nice_doc/wiki/Nice-Tools)
 
 ***
 
