@@ -3,7 +3,7 @@
 
 ####技术分享
 
-* [Android各种技术帖](https://github.com/Nice-Cxy/nice_doc/wiki/Android)
+* [Android各种技术帖收集](https://github.com/Nice-Cxy/nice_doc/wiki/Android)
 
 ####工具分享
 
